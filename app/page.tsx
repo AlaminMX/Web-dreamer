@@ -236,7 +236,7 @@ export default function WebsiteDreamerLanding() {
                   <span className="text-sm">Subdomain only</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Check className="h-4 w-4 text-green-500" />
+                  <Check className="h-4 w-4 text-red-500" />
                   <span className="text-sm">Custom domain</span>
                 </div>
                 <div className="flex items-center gap-2">
@@ -252,7 +252,7 @@ export default function WebsiteDreamerLanding() {
                   <span className="text-sm">E-commerce ready</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <X className="h-4 w-4 text-red-500" />
+                  <X className="h-4 w-4 text-green-500" />
                   <span className="text-sm">24/7 support</span>
                 </div>
               </CardContent>
@@ -269,7 +269,7 @@ export default function WebsiteDreamerLanding() {
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="flex items-center gap-2">
-                  <X className="h-4 w-4 text-red-500" />
+                  <X className="h-4 w-4 text-green-500" />
                   <span className="text-sm">Subdomain only</span>
                 </div>
                 <div className="flex items-center gap-2">
@@ -300,7 +300,7 @@ export default function WebsiteDreamerLanding() {
               <CardHeader>
                 <CardTitle className="text-center">Premium</CardTitle>
                 <CardDescription className="text-center">
-                  <span className="text-3xl font-bold">₦150,000</span>
+                  <span className="text-3xl font-bold">₦150,000 + </span>
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-3">
