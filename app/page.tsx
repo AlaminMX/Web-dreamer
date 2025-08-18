@@ -341,9 +341,9 @@ export default function WebsiteDreamerLanding() {
           <p className="text-xl text-muted-foreground mb-8">
             Ready to turn your vision into reality? Let's build something amazing together.
           </p>
-          <Button size="lg" className="text-lg px-8 py-6">
+          <a href="#" size="lg" className="text-lg px-8 py-6">
             Start Building Now
-          </Button>
+          </a>
         </div>
       </section>
 
@@ -353,7 +353,7 @@ export default function WebsiteDreamerLanding() {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="mb-4 md:mb-0">
               <h3 className="text-xl font-bold text-primary">Netville</h3>
-              <p className="text-sm text-muted-foreground">Powered by Website Dreamer</p>
+              <p className="text-sm text-muted-foreground">Powered by Nexel</p>
             </div>
             <div className="flex items-center gap-4">
               <Button variant="outline" size="sm" className="flex items-center gap-2 bg-transparent">
