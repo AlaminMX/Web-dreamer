@@ -341,9 +341,9 @@ export default function WebsiteDreamerLanding() {
           <p className="text-xl text-muted-foreground mb-8">
             Ready to turn your vision into reality? Let's build something amazing together.
           </p>
-          <a href="#" size="lg" className="text-lg px-8 py-6">
+          <Button><a href="#" size="lg" className="text-lg px-8 py-6">
             Start Building Now
-          </a>
+          </a></Button>
         </div>
       </section>
 
